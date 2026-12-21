@@ -174,6 +174,10 @@ export function Footer({
         <div className="mt-8 border-t border-white/15 pt-8">
           <p className="text-center text-[13px] text-muted-foreground">
             &copy; {currentYear} {cabinetName}. Tous droits réservés.
+            {" · "}
+            <Link href="/mentions-legales" className="hover:text-background transition-colors">
+              Mentions légales
+            </Link>
           </p>
         </div>
       </div>

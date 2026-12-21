@@ -9,6 +9,7 @@ const PAGES = [
   { path: '/identifier-mon-besoin', name: 'Identifier mon besoin' },
   { path: '/rendez-vous', name: 'Rendez-vous' },
   { path: '/contact', name: 'Contact' },
+  { path: '/mentions-legales', name: 'Mentions légales' },
 ] as const;
 
 for (const { path, name } of PAGES) {
